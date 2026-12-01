@@ -1,8 +1,63 @@
-:root { --bg: #fbfaf8; --text: #1d1c1a; --muted: #5d5a55; --link: #1f5fbf; }
-@media (prefers-color-scheme: dark) { :root { --bg: #151413; --text: #ecebe8; --muted: #a8a49d; --link: #8fb6f2; } }
+:root {
+  --bg: #fbfaf8; --surface: #ffffff; --line: #e6e2dc; --text: #1d1c1a; --muted: #5d5a55;
+  --accent: #e8482a; --accent-ink: #ffffff; --link: #b8361c; --ink: #18171c;
+  --radius: 14px; --wrap: 68rem;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #121115; --surface: #1b1a20; --line: #2d2b33; --text: #ecebe8; --muted: #a8a49d; --link: #ff8a6b; }
+}
+* { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
-main { max-width: 42rem; margin: 0 auto; padding: 3rem 1rem 4rem; }
-h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 1rem; }
-h2 { font-size: 1.15rem; margin: 2rem 0 .5rem; }
 a { color: var(--link); }
+img { max-width: 100%; display: block; }
+h1, h2, h3 { line-height: 1.2; letter-spacing: -0.01em; }
+h1 { font-size: clamp(2rem, 5vw, 3.1rem); margin: 0 0 1rem; }
+h2 { font-size: 1.6rem; margin: 0 0 1rem; }
+h3 { font-size: 1.08rem; margin: 0 0 .35rem; }
 li { margin-bottom: .4rem; }
+
+.wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 1rem; }
+main { max-width: 44rem; margin: 0 auto; padding: 2.5rem 1rem 4rem; }
+main.home { max-width: none; padding: 0; }
+
+.site-head { border-bottom: 1px solid var(--line); background: var(--bg); }
+.site-head .wrap { display: flex; align-items: center; gap: 1.5rem; min-height: 4rem; flex-wrap: wrap; }
+.brand { display: flex; align-items: center; gap: .6rem; font-weight: 700; color: var(--text); text-decoration: none; font-size: 1.1rem; }
+.brand img { width: 34px; height: 34px; }
+.site-head nav { display: flex; gap: 1.2rem; flex-wrap: wrap; margin-left: auto; font-size: .95rem; }
+.site-head nav a { color: var(--muted); text-decoration: none; }
+.site-head nav a:hover { color: var(--text); }
+
+.hero { padding: 4.5rem 0 3.5rem; }
+.hero .wrap { display: grid; grid-template-columns: 1fr auto; gap: 3rem; align-items: center; }
+.hero p.lead { font-size: 1.2rem; color: var(--muted); max-width: 36rem; margin: 0 0 1.6rem; }
+.hero .art { width: 220px; height: 220px; }
+.button { display: inline-block; background: var(--accent); color: var(--accent-ink); padding: .7rem 1.2rem; border-radius: 999px; text-decoration: none; font-weight: 600; }
+.button.ghost { background: transparent; color: var(--text); border: 1px solid var(--line); margin-left: .5rem; }
+
+section.band { padding: 3.5rem 0; border-top: 1px solid var(--line); }
+.steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; counter-reset: step; padding: 0; list-style: none; margin: 0; }
+.steps li, .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.2rem; margin: 0; }
+.steps li::before { counter-increment: step; content: counter(step); display: inline-grid; place-items: center; width: 1.9rem; height: 1.9rem; border-radius: 50%; background: var(--accent); color: var(--accent-ink); font-weight: 700; margin-bottom: .7rem; }
+.steps p, .card p { margin: 0; color: var(--muted); font-size: .96rem; }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.platforms { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.platforms .card ul { margin: .5rem 0 0; padding-left: 1.1rem; color: var(--muted); font-size: .96rem; }
+details { border-bottom: 1px solid var(--line); padding: .9rem 0; }
+details summary { cursor: pointer; font-weight: 600; }
+details p { color: var(--muted); margin: .6rem 0 0; }
+.faq { max-width: 46rem; }
+
+.site-foot { border-top: 1px solid var(--line); padding: 2rem 0 3rem; color: var(--muted); font-size: .93rem; }
+.site-foot .wrap { display: flex; gap: 1.2rem; flex-wrap: wrap; align-items: center; }
+.site-foot a { color: var(--muted); }
+.site-foot .spacer { margin-left: auto; }
+
+@media (max-width: 860px) {
+  .hero .wrap { grid-template-columns: 1fr; }
+  .hero .art { width: 140px; height: 140px; order: -1; }
+  .steps { grid-template-columns: repeat(2, 1fr); }
+  .grid, .platforms { grid-template-columns: 1fr; }
+  .site-head nav { margin-left: 0; }
+}
+@media (max-width: 480px) { .steps { grid-template-columns: 1fr; } .button.ghost { margin: .6rem 0 0; } }

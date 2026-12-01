@@ -1,25 +1,92 @@
 <!doctype html>
-<html lang="de">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Clip-Finder</title>
+<title>Clip-Finder – vertical clips from Twitch streams</title>
+<meta name="description" content="Clip-Finder finds the best moments in Twitch streams, turns them into vertical short videos and publishes them to your own TikTok, YouTube and Instagram accounts.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main>
-<h1>Clip-Finder</h1>
-<p>Clip-Finder ist ein privates Werkzeug, das auf dem eigenen Rechner läuft. Es sucht in Twitch-Streams nach guten Stellen, schneidet daraus Kurzvideos im Hochformat und lädt die fertigen Videos auf die eigenen Kanäle hoch.</p>
+<header class="site-head"><div class="wrap">
+  <a class="brand" href="./"><img src="icon-512.png" alt="" width="34" height="34">Clip-Finder</a>
+  <nav>
+    <a href="#how">How it works</a>
+    <a href="#features">Features</a>
+    <a href="#platforms">Platforms &amp; data</a>
+    <a href="#faq">FAQ</a>
+    <a href="de.html" lang="de">Deutsch</a>
+  </nav>
+</div></header>
 
-<h2>Was das Tool mit deinen Konten macht</h2>
-<ul>
-<li><strong>YouTube:</strong> lädt fertige Videos auf den Kanal hoch, den du bei der Anmeldung auswählst, und liest die Aufrufzahlen dieser Videos.</li>
-<li><strong>TikTok:</strong> lädt fertige Videos auf das angemeldete Konto hoch.</li>
-<li><strong>Instagram:</strong> veröffentlicht fertige Videos als Reels auf dem angemeldeten Konto und liest deren Aufrufzahlen.</li>
-</ul>
-<p>Das Tool wird nur vom Betreiber für die eigenen Kanäle genutzt. Es ist kein öffentlicher Dienst und es gibt keine Registrierung.</p>
+<main class="home">
+<section class="hero"><div class="wrap">
+  <div>
+    <h1>From long Twitch streams to finished vertical clips.</h1>
+    <p class="lead">Clip-Finder is a desktop tool for clip channels. It spots the moments viewers react to, cuts them into 9:16 short videos with captions and facecam, and publishes them to your own TikTok, YouTube and Instagram accounts.</p>
+    <a class="button" href="#how">See how it works</a><a class="button ghost" href="privacy.html">Privacy Policy</a>
+  </div>
+  <img class="art" src="icon-1024.png" alt="Clip-Finder app icon" width="220" height="220">
+</div></section>
 
-<p><a href="datenschutz.html">Datenschutzerklärung</a> · <a href="nutzungsbedingungen.html">Nutzungsbedingungen</a></p>
+<section class="band" id="how"><div class="wrap">
+  <h2>How it works</h2>
+  <ol class="steps">
+    <li><h3>Collect</h3><p>Clip-Finder follows the streamers you choose and collects new Twitch clips and VODs automatically.</p></li>
+    <li><h3>Find the moments</h3><p>Chat activity, view counts and audio peaks show which moments are worth a short video.</p></li>
+    <li><h3>Edit</h3><p>Each clip is reframed to 9:16 with the facecam on top, burned-in captions and a title – ready to review in the editor.</p></li>
+    <li><h3>Publish</h3><p>Approved videos go to the connected accounts. On TikTok they arrive as a draft in your inbox, so you post them yourself.</p></li>
+  </ol>
+</div></section>
+
+<section class="band" id="features"><div class="wrap">
+  <h2>Features</h2>
+  <div class="grid">
+    <div class="card"><h3>Moment detection</h3><p>Ranks clips by chat reactions, view growth and loudness instead of watching hours of footage.</p></div>
+    <div class="card"><h3>Vertical editor</h3><p>Timeline with facecam and gameplay layers, trimming, captions and live 9:16 preview.</p></div>
+    <div class="card"><h3>Automatic captions</h3><p>Speech is transcribed on the computer and placed as readable, word-timed subtitles.</p></div>
+    <div class="card"><h3>Multiple accounts</h3><p>One finished video can go to several channels, each with its own title and hashtags.</p></div>
+    <div class="card"><h3>Scheduling</h3><p>Uploads can be planned for later; a status view shows what is uploaded, waiting or posted.</p></div>
+    <div class="card"><h3>Performance overview</h3><p>View counts of published videos are collected in one place to see which clips work.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="platforms"><div class="wrap">
+  <h2>Platforms &amp; what Clip-Finder accesses</h2>
+  <div class="platforms">
+    <div class="card"><h3>TikTok</h3><p>Login Kit and Content Posting API.</p>
+      <ul><li>Reads basic profile info (display name, account ID) to show which account is connected.</li>
+      <li>Uploads finished videos as drafts to the TikTok inbox.</li>
+      <li>Reads the list of own videos to link a posted draft to its public post.</li></ul></div>
+    <div class="card"><h3>YouTube</h3><p>YouTube Data API.</p>
+      <ul><li>Uploads videos to the channel chosen at login.</li>
+      <li>Reads view counts of those videos.</li></ul></div>
+    <div class="card"><h3>Instagram</h3><p>Instagram Graph API.</p>
+      <ul><li>Publishes videos as Reels on the connected account.</li>
+      <li>Reads views, likes and comment counts of those Reels.</li></ul></div>
+  </div>
+  <p>Access tokens are stored only on the user's own computer. No data is sold, shared or used for advertising. Details: <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a>.</p>
+</div></section>
+
+<section class="band" id="faq"><div class="wrap faq">
+  <h2>FAQ</h2>
+  <details><summary>Who is Clip-Finder for?</summary><p>For people who run clip channels about Twitch streamers and want to publish short videos to their own accounts without editing every clip by hand.</p></details>
+  <details><summary>Where does Clip-Finder run?</summary><p>On your own Windows computer. Videos are processed locally; there is no cloud service and no account to sign up for.</p></details>
+  <details><summary>Does Clip-Finder post to TikTok without me?</summary><p>No. Videos are sent to your TikTok inbox as drafts. You open the draft in the TikTok app, check it and post it yourself.</p></details>
+  <details><summary>How do I disconnect an account?</summary><p>Click “Disconnect” in Clip-Finder's settings – the stored token is deleted immediately. You can also revoke access in your TikTok, Google or Instagram account settings.</p></details>
+  <details><summary>How can I contact you?</summary><p>Through the operator's GitHub profile: <a href="https://github.com/Raizog">github.com/Raizog</a>.</p></details>
+</div></section>
 </main>
+
+<footer class="site-foot"><div class="wrap">
+  <span>© 2026 Clip-Finder</span>
+  <a href="privacy.html">Privacy Policy</a>
+  <a href="terms.html">Terms of Service</a>
+  <a href="https://github.com/Raizog">Contact</a>
+  <a class="spacer" href="de.html" lang="de">Deutsch</a>
+</div></footer>
 </body>
 </html>

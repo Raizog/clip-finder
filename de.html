@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clip-Finder – Hochformat-Clips aus Twitch-Streams</title>
+<meta name="description" content="Clip-Finder findet die besten Stellen in Twitch-Streams, schneidet daraus Kurzvideos im Hochformat und veröffentlicht sie auf den eigenen TikTok-, YouTube- und Instagram-Konten.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-head"><div class="wrap">
+  <a class="brand" href="de.html"><img src="icon-512.png" alt="" width="34" height="34">Clip-Finder</a>
+  <nav>
+    <a href="#ablauf">So funktioniert's</a>
+    <a href="#funktionen">Funktionen</a>
+    <a href="#plattformen">Plattformen &amp; Daten</a>
+    <a href="#fragen">Fragen</a>
+    <a href="./" lang="en">English</a>
+  </nav>
+</div></header>
+
+<main class="home">
+<section class="hero"><div class="wrap">
+  <div>
+    <h1>Aus langen Twitch-Streams werden fertige Hochformat-Clips.</h1>
+    <p class="lead">Clip-Finder ist ein Desktop-Werkzeug für Clip-Kanäle. Es findet die Stellen, auf die Zuschauer reagieren, schneidet sie zu 9:16-Kurzvideos mit Untertiteln und Facecam und veröffentlicht sie auf den eigenen TikTok-, YouTube- und Instagram-Konten.</p>
+    <a class="button" href="#ablauf">So funktioniert's</a><a class="button ghost" href="datenschutz.html">Datenschutz</a>
+  </div>
+  <img class="art" src="icon-1024.png" alt="Clip-Finder-App-Icon" width="220" height="220">
+</div></section>
+
+<section class="band" id="ablauf"><div class="wrap">
+  <h2>So funktioniert's</h2>
+  <ol class="steps">
+    <li><h3>Sammeln</h3><p>Clip-Finder folgt den gewählten Streamern und holt neue Twitch-Clips und VODs von selbst.</p></li>
+    <li><h3>Stellen finden</h3><p>Chat-Aktivität, Aufrufe und Lautstärke zeigen, welche Momente ein Kurzvideo wert sind.</p></li>
+    <li><h3>Bearbeiten</h3><p>Jeder Clip wird ins Hochformat gebracht, mit Facecam oben, eingebrannten Untertiteln und Titel – zum Prüfen im Editor.</p></li>
+    <li><h3>Veröffentlichen</h3><p>Freigegebene Videos gehen an die verbundenen Konten. Bei TikTok landen sie als Entwurf im Posteingang – gepostet wird von dir selbst.</p></li>
+  </ol>
+</div></section>
+
+<section class="band" id="funktionen"><div class="wrap">
+  <h2>Funktionen</h2>
+  <div class="grid">
+    <div class="card"><h3>Stellen-Erkennung</h3><p>Sortiert Clips nach Chat-Reaktionen, Aufrufzuwachs und Lautstärke, statt stundenlang Material anzusehen.</p></div>
+    <div class="card"><h3>Hochformat-Editor</h3><p>Zeitleiste mit Facecam- und Spielebene, Zuschnitt, Untertiteln und 9:16-Vorschau.</p></div>
+    <div class="card"><h3>Automatische Untertitel</h3><p>Die Sprache wird auf dem eigenen Rechner erkannt und als gut lesbare, wortgenaue Untertitel gesetzt.</p></div>
+    <div class="card"><h3>Mehrere Konten</h3><p>Ein fertiges Video kann auf mehrere Kanäle gehen, jeweils mit eigenem Titel und Hashtags.</p></div>
+    <div class="card"><h3>Zeitplan</h3><p>Uploads lassen sich für später planen; eine Übersicht zeigt, was hochgeladen, wartend oder gepostet ist.</p></div>
+    <div class="card"><h3>Aufrufe im Blick</h3><p>Die Aufrufzahlen veröffentlichter Videos laufen an einer Stelle zusammen.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="plattformen"><div class="wrap">
+  <h2>Plattformen &amp; worauf Clip-Finder zugreift</h2>
+  <div class="platforms">
+    <div class="card"><h3>TikTok</h3><p>Login Kit und Content Posting API.</p>
+      <ul><li>Liest Basis-Profildaten (Anzeigename, Konto-ID), um das verbundene Konto anzuzeigen.</li>
+      <li>Lädt fertige Videos als Entwurf in den TikTok-Posteingang.</li>
+      <li>Liest die Liste der eigenen Videos, um einen geposteten Entwurf seinem Post zuzuordnen.</li></ul></div>
+    <div class="card"><h3>YouTube</h3><p>YouTube Data API.</p>
+      <ul><li>Lädt Videos auf den bei der Anmeldung gewählten Kanal.</li>
+      <li>Liest die Aufrufzahlen dieser Videos.</li></ul></div>
+    <div class="card"><h3>Instagram</h3><p>Instagram Graph API.</p>
+      <ul><li>Veröffentlicht Videos als Reels auf dem verbundenen Konto.</li>
+      <li>Liest Aufrufe, Likes und Kommentarzahl dieser Reels.</li></ul></div>
+  </div>
+  <p>Zugangsschlüssel werden nur auf dem eigenen Rechner gespeichert. Daten werden nicht verkauft, weitergegeben oder für Werbung genutzt. Details: <a href="datenschutz.html">Datenschutzerklärung</a> · <a href="nutzungsbedingungen.html">Nutzungsbedingungen</a>.</p>
+</div></section>
+
+<section class="band" id="fragen"><div class="wrap faq">
+  <h2>Fragen</h2>
+  <details><summary>Für wen ist Clip-Finder?</summary><p>Für Betreiber von Clip-Kanälen zu Twitch-Streamern, die Kurzvideos auf ihren eigenen Konten veröffentlichen wollen, ohne jeden Clip von Hand zu schneiden.</p></details>
+  <details><summary>Wo läuft Clip-Finder?</summary><p>Auf dem eigenen Windows-Rechner. Videos werden lokal verarbeitet; es gibt keinen Cloud-Dienst und keine Registrierung.</p></details>
+  <details><summary>Postet Clip-Finder ohne mich auf TikTok?</summary><p>Nein. Videos landen als Entwurf im TikTok-Posteingang. Du öffnest den Entwurf in der TikTok-App, prüfst ihn und postest selbst.</p></details>
+  <details><summary>Wie trenne ich ein Konto?</summary><p>In den Einstellungen von Clip-Finder auf „Trennen“ klicken – der gespeicherte Schlüssel wird sofort gelöscht. Zusätzlich lässt sich der Zugriff in den Einstellungen von TikTok, Google oder Instagram widerrufen.</p></details>
+  <details><summary>Wie erreiche ich euch?</summary><p>Über das GitHub-Profil des Betreibers: <a href="https://github.com/Raizog">github.com/Raizog</a>.</p></details>
+</div></section>
+</main>
+
+<footer class="site-foot"><div class="wrap">
+  <span>© 2026 Clip-Finder</span>
+  <a href="datenschutz.html">Datenschutz</a>
+  <a href="nutzungsbedingungen.html">Nutzungsbedingungen</a>
+  <a href="https://github.com/Raizog">Kontakt</a>
+  <a class="spacer" href="./" lang="en">English</a>
+</div></footer>
+</body>
+</html>
