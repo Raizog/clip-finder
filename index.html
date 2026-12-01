@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Clip-Finder – vertical clips from Twitch streams</title>
-<meta name="description" content="Clip-Finder finds the best moments in Twitch streams, turns them into vertical short videos and publishes them to your own TikTok, YouTube and Instagram accounts.">
+<meta name="description" content="Clip-Finder finds the best moments in Twitch streams, turns them into vertical short videos and publishes them to my TikTok, YouTube and Instagram accounts after I approve them.">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -26,7 +26,7 @@
 <section class="hero"><div class="wrap">
   <div>
     <h1>From long Twitch streams to finished vertical clips.</h1>
-    <p class="lead">Clip-Finder is a desktop tool for clip channels. It spots the moments viewers react to, cuts them into 9:16 short videos with captions and facecam, and publishes them to your own TikTok, YouTube and Instagram accounts.</p>
+    <p class="lead">I built Clip-Finder for my clip channels. It spots the moments viewers react to, cuts them into 9:16 short videos with captions and facecam, and publishes them to my TikTok, YouTube and Instagram accounts once I've approved them.</p>
     <a class="button" href="#how">See how it works</a><a class="button ghost" href="privacy.html">Privacy Policy</a>
   </div>
   <img class="art" src="icon-1024.png" alt="Clip-Finder app icon" width="220" height="220">
@@ -35,22 +35,22 @@
 <section class="band" id="how"><div class="wrap">
   <h2>How it works</h2>
   <ol class="steps">
-    <li><h3>Collect</h3><p>Clip-Finder follows the streamers you choose and collects new Twitch clips and VODs automatically.</p></li>
+    <li><h3>Collect</h3><p>Clip-Finder follows the streamers I choose and collects new Twitch clips and VODs automatically.</p></li>
     <li><h3>Find the moments</h3><p>Chat activity, view counts and audio peaks show which moments are worth a short video.</p></li>
-    <li><h3>Edit</h3><p>Each clip is reframed to 9:16 with the facecam on top, burned-in captions and a title – ready to review in the editor.</p></li>
-    <li><h3>Publish</h3><p>Approved videos go to the connected accounts. On TikTok they arrive as a draft in your inbox, so you post them yourself.</p></li>
+    <li><h3>Edit</h3><p>Each clip is reframed to 9:16 with the facecam on top, burned-in captions and a title – ready for me to review in the editor.</p></li>
+    <li><h3>Publish</h3><p>Once I've checked and approved a video, it is posted automatically to the connected accounts – right away or at the time I scheduled.</p></li>
   </ol>
 </div></section>
 
 <section class="band" id="features"><div class="wrap">
   <h2>Features</h2>
   <div class="grid">
-    <div class="card"><h3>Moment detection</h3><p>Ranks clips by chat reactions, view growth and loudness instead of watching hours of footage.</p></div>
+    <div class="card"><h3>Moment detection</h3><p>Ranks clips by chat reactions, view growth and loudness, so I don't have to watch hours of footage.</p></div>
     <div class="card"><h3>Vertical editor</h3><p>Timeline with facecam and gameplay layers, trimming, captions and live 9:16 preview.</p></div>
-    <div class="card"><h3>Automatic captions</h3><p>Speech is transcribed on the computer and placed as readable, word-timed subtitles.</p></div>
+    <div class="card"><h3>Automatic captions</h3><p>Speech is transcribed on my computer and placed as readable, word-timed subtitles.</p></div>
     <div class="card"><h3>Multiple accounts</h3><p>One finished video can go to several channels, each with its own title and hashtags.</p></div>
     <div class="card"><h3>Scheduling</h3><p>Uploads can be planned for later; a status view shows what is uploaded, waiting or posted.</p></div>
-    <div class="card"><h3>Performance overview</h3><p>View counts of published videos are collected in one place to see which clips work.</p></div>
+    <div class="card"><h3>Performance overview</h3><p>View counts of published videos are collected in one place so I can see which clips work.</p></div>
   </div>
 </div></section>
 
@@ -59,8 +59,8 @@
   <div class="platforms">
     <div class="card"><h3>TikTok</h3><p>Login Kit and Content Posting API.</p>
       <ul><li>Reads basic profile info (display name, account ID) to show which account is connected.</li>
-      <li>Uploads finished videos as drafts to the TikTok inbox.</li>
-      <li>Reads the list of own videos to link a posted draft to its public post.</li></ul></div>
+      <li>Posts videos I have approved to the connected account.</li>
+      <li>Reads the list of the account's own videos to link each upload to its public post.</li></ul></div>
     <div class="card"><h3>YouTube</h3><p>YouTube Data API.</p>
       <ul><li>Uploads videos to the channel chosen at login.</li>
       <li>Reads view counts of those videos.</li></ul></div>
@@ -68,16 +68,16 @@
       <ul><li>Publishes videos as Reels on the connected account.</li>
       <li>Reads views, likes and comment counts of those Reels.</li></ul></div>
   </div>
-  <p>Access tokens are stored only on the user's own computer. No data is sold, shared or used for advertising. Details: <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a>.</p>
+  <p>Access tokens are stored only on my own computer. No data is sold, shared or used for advertising. Details: <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a>.</p>
 </div></section>
 
 <section class="band" id="faq"><div class="wrap faq">
   <h2>FAQ</h2>
-  <details><summary>Who is Clip-Finder for?</summary><p>For people who run clip channels about Twitch streamers and want to publish short videos to their own accounts without editing every clip by hand.</p></details>
-  <details><summary>Where does Clip-Finder run?</summary><p>On your own Windows computer. Videos are processed locally; there is no cloud service and no account to sign up for.</p></details>
-  <details><summary>Does Clip-Finder post to TikTok without me?</summary><p>No. Videos are sent to your TikTok inbox as drafts. You open the draft in the TikTok app, check it and post it yourself.</p></details>
-  <details><summary>How do I disconnect an account?</summary><p>Click “Disconnect” in Clip-Finder's settings – the stored token is deleted immediately. You can also revoke access in your TikTok, Google or Instagram account settings.</p></details>
-  <details><summary>How can I contact you?</summary><p>Through the operator's GitHub profile: <a href="https://github.com/Raizog">github.com/Raizog</a>.</p></details>
+  <details><summary>Who is Clip-Finder for?</summary><p>I built it for my own clip channels about Twitch streamers, so I can publish short videos to my accounts without editing every clip by hand.</p></details>
+  <details><summary>Where does Clip-Finder run?</summary><p>On my own Windows computer. Videos are processed locally; there is no cloud service and no account to sign up for.</p></details>
+  <details><summary>Does Clip-Finder post automatically?</summary><p>Yes – but only clips I have reviewed. I check every clip in Clip-Finder first and approve it; after that it is posted automatically to the accounts I picked, either right away or at the scheduled time. Nothing goes online without my approval.</p></details>
+  <details><summary>How are accounts removed?</summary><p>Directly in Clip-Finder: in the settings I click “Disconnect” on the account, and the stored token is deleted immediately. After that, nothing is uploaded to that account anymore.</p></details>
+  <details><summary>How can I contact you?</summary><p>Contact me through my GitHub profile: <a href="https://github.com/Raizog">github.com/Raizog</a>.</p></details>
 </div></section>
 </main>
 
